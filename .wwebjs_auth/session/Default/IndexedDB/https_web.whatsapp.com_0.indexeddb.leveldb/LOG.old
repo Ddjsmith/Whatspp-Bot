@@ -1,0 +1,18 @@
+2026/06/22-14:23:39.712 21d3 Reusing MANIFEST /home/blacksmith/Desktop/Python /whatsapp-telegram-bot/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/22-14:23:39.712 21d3 Recovering log #13
+2026/06/22-14:23:39.715 21d3 Reusing old log /home/blacksmith/Desktop/Python /whatsapp-telegram-bot/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000013.log 
+2026/06/22-14:23:44.109 21d3 Compacting 1@1 + 1@2 files
+2026/06/22-14:23:44.180 21d3 Generated table #16@1: 26665 keys, 1204788 bytes
+2026/06/22-14:23:44.180 21d3 Compacted 1@1 + 1@2 files => 1204788 bytes
+2026/06/22-14:23:44.196 21d3 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/22-14:23:44.197 21d3 Delete type=2 #12
+2026/06/22-14:23:44.197 21d3 Delete type=2 #14
+2026/06/22-14:24:22.279 21d3 Level-0 table #18: started
+2026/06/22-14:24:22.345 21d3 Level-0 table #18: 1135822 bytes OK
+2026/06/22-14:24:22.396 21d3 Delete type=0 #13
+2026/06/22-14:28:54.850 21d3 Compacting 1@1 + 1@2 files
+2026/06/22-14:28:55.913 21d3 Generated table #19@1: 29811 keys, 1377011 bytes
+2026/06/22-14:28:55.913 21d3 Compacted 1@1 + 1@2 files => 1377011 bytes
+2026/06/22-14:28:55.930 21d3 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/22-14:28:55.930 21d3 Delete type=2 #16
+2026/06/22-14:28:55.930 21d3 Delete type=2 #18
